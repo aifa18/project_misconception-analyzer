@@ -1,0 +1,21 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables / secrets
+.env
+
+# Dataset lokal
+data/
+
+# ZIP hasil training
+*.zip
+
+# Cache
+.ipynb_checkpoints/
+
+models/cross_encoder/model.safetensors
+models/tfidf_clf/model.joblib

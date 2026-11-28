@@ -1,0 +1,1 @@
+{"epochs": 15, "batch_size": 64, "lr": 0.001, "temperature": 0.05, "max_q_len": 160, "max_m_len": 48, "shared": true, "seed": 42}

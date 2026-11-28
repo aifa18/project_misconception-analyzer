@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diagnostic Quiz Portal — Misconception Analyzer</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🧠 Misconception Analyzer</div>
+    <div class="model-badge" id="modelBadge">memuat model…</div>
+  </header>
+
+  <main class="container">
+    <!-- Layar 1: pengaturan kuis -->
+    <section id="startScreen" class="card">
+      <h1>Diagnostic Quiz Portal</h1>
+      <p class="muted">Kerjakan kuis pilihan ganda. Kalau jawabanmu salah, sistem tidak cuma bilang
+        "Salah" — sistem mendiagnosis <b>miskonsepsi</b> yang kemungkinan membuatmu memilih opsi itu.</p>
+      <label>Topik
+        <select id="subjectSelect"><option value="">Semua topik (acak)</option></select>
+      </label>
+      <label>Jumlah soal
+        <select id="nSelect"><option>5</option><option selected>10</option><option>15</option></select>
+      </label>
+      <button id="startBtn" class="btn primary">Mulai Kuis</button>
+    </section>
+
+    <!-- Layar 2: soal -->
+    <section id="quizScreen" class="hidden">
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="card">
+        <div class="meta"><span id="qSubject" class="chip"></span><span id="qCounter" class="muted"></span></div>
+        <div id="qConstruct" class="construct"></div>
+        <div id="qText" class="qtext"></div>
+        <div id="options" class="options"></div>
+        <div id="feedback"></div>
+        <div class="actions"><button id="nextBtn" class="btn primary hidden">Soal berikutnya →</button></div>
+      </div>
+    </section>
+
+    <!-- Layar 3: ringkasan -->
+    <section id="summaryScreen" class="hidden card">
+      <h1>Hasil Diagnosis</h1>
+      <div id="scoreBox" class="score"></div>
+      <h3>Miskonsepsi yang terdeteksi</h3>
+      <div id="summaryList"></div>
+      <button id="restartBtn" class="btn">Ulangi kuis</button>
+    </section>
+  </main>
+
+  <footer class="muted foot">Dataset: Eedi — Mining Misconceptions in Mathematics · Proyek Machine Learning</footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

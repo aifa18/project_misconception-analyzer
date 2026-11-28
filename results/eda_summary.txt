@@ -1,0 +1,10 @@
+Jumlah soal                 : 1869
+Jumlah topik (Subject)      : 163
+Jumlah konsep (Construct)   : 757
+Total opsi pengecoh         : 5607
+Opsi pengecoh berlabel      : 4370 (77.9%)
+Miskonsepsi di katalog      : 2587
+Miskonsepsi muncul di train : 1604
+Miskonsepsi muncul 1x       : 747
+Miskonsepsi tidak pernah muncul: 983
+Soal mengandung gambar      : 631
